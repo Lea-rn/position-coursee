@@ -1,0 +1,42 @@
+.container {  display: grid;
+  grid-template-columns:  repeat(3 ,1fr);
+  grid-template-rows: 1fr 2.5fr 1.5fr 1.5fr 1.5fr 1fr;
+  gap: 0px 0px;
+ 
+  grid-template-areas:
+    "header header header"
+    "cover cover cover"
+    "side main main"
+    "side banner banner"
+    "side pub img-pub"
+    "footer footer footer";
+}
+
+body {
+    margin: 0px;
+}
+* {
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.header { grid-area: header; 
+background-color: aqua;}
+
+.cover { grid-area: cover; 
+background-color: blue;
+height: 200px; }
+
+.footer { grid-area: footer;background-color: aqua; }
+
+.side { grid-area: side; background-color: red; }
+
+.main { grid-area: main; background-color: rgb(77, 77, 227); }
+
+.banner { grid-area: banner; background-color: yellowgreen; }
+
+.pub { grid-area: pub; background-color: purple; }
+
+.img-pub { grid-area: img-pub; background-color: greenyellow; }
